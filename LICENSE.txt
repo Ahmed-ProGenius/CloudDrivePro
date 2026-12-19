@@ -1,0 +1,27 @@
+PROPRIETARY SOFTWARE LICENSE
+ALL RIGHTS RESERVED
+
+Copyright (c) 2026 Ahmed-ProGenius and iifamily409-rgb (iifamily409@gmail.com).
+
+CloudDrive Pro, including its software, source code, object code, documentation,
+designs, branding, and associated materials (the "Software"), is proprietary
+and protected by applicable copyright and other intellectual property laws.
+
+All rights are reserved by the copyright holders.
+
+No license or other rights are granted to any person or entity to use, copy,
+modify, adapt, publish, distribute, sublicense, sell, rent, lease, or otherwise
+commercially exploit the Software, in whole or in part, without prior written
+permission from the copyright holders.
+
+The Software is provided "AS IS", to the maximum extent permitted by applicable
+law, without warranties or conditions of any kind, express or implied. To the
+maximum extent permitted by applicable law, the copyright holders shall not be
+liable for any claim, damages, or other liability arising from, out of, or in
+connection with the Software or its use.
+
+Requests for written permission may be directed to the copyright holders.
+
+This notice does not grant rights to third-party software, services, names,
+or trademarks that may be used by or referenced in the Software; those remain
+subject to their respective licenses and owners.
